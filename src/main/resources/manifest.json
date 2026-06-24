@@ -1,22 +1,20 @@
 {
-    "Group": "Example",
-    "Name": "ExamplePlugin",
+    "Group": "Nyfaria",
+    "Name": "NyfsSpiders",
     "Version": "0.0.2",
-    "Description": "An example plugin for HyTale!",
+    "Description": "Nyf's Spiders for HyTale!",
     "Authors": [
         {
-            "Name": "It's you!"
+            "Name": "Nyfaria"
         }
     ],
-    "Website": "example.org",
+    "Website": "nyfaria.com",
     "ServerVersion": "*",
     "Dependencies": {
-        
-    },
-    "OptionalDependencies": {
-        
+        "Hytale:EntityModule": "*",
+        "Hytale:NPC": "*"
     },
     "DisabledByDefault": false,
-    "Main": "org.example.plugin.ExamplePlugin",
+    "Main": "com.nyfaria.nyfsspiders.NyfsSpiders",
     "IncludesAssetPack": true
 }

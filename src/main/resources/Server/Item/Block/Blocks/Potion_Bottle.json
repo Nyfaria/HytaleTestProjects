@@ -1,0 +1,17 @@
+{
+  "DrawType": "Model",
+  "Textures": [
+    {
+      "All": "Blocks/potion_bottle.png"
+    }
+  ],
+  "CubeShadingMode": "Reflective",
+  "CustomModel": "Blocks/potion_bottle.blockymodel",
+  "Material": "Solid",
+  "RequiresAlphaBlending": false,
+  "Opacity": "Cutout",
+  "Light": {
+    "Color": "#104",
+    "Radius": 15
+  }
+}
